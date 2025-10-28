@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>Campus Explorer</title>
+	<link href="/style.css" rel="stylesheet"/>
+</head>
+<body>
+<div id="app">
+	<h1>Campus Explorer</h1>
+	<p class="subtitle">Explore UBC campus buildings and rooms with interactive maps and insights</p>
+
+	<!-- Error/Message Display -->
+	<div id="messageContainer" class="message" style="display: none;"></div>
+
+	<!-- Current Datasets -->
+	<div class="datasets-panel">
+		<h2>Current Datasets</h2>
+		<div id="datasetsContainer">
+			<div class="empty-state">No datasets found. Upload a rooms dataset using curl or Postman.</div>
+		</div>
+	</div>
+
+	<!-- Map Container -->
+	<div id="mapContainer"></div>
+
+	<!-- Main Content Area -->
+	<div id="mainContent">
+		<!-- Walking Times Display -->
+		<div id="walkingTimes">
+			<p>Select 2 or more rooms to see walking times</p>
+		</div>
+		<!-- Room Selection Interface -->
+		<div id="roomSelection">
+			<h3>Select Rooms (0-5)</h3>
+			<div id="selectedCount">Selected: 0/5</div>
+			<div id="roomList">Upload a rooms dataset to see buildings and rooms...</div>
+		</div>
+		<!-- Selected Rooms Display -->
+		<div id="selectedRooms">
+			<p>No rooms selected</p>
+		</div>
+	</div>
+</div>
+
+<!-- Google Maps API - Removed for security as this is a Vanilla HTML/JS site -->
+<script>
+</script>
+
+<!-- Application Scripts -->
+<script src="/utils.js"></script>
+<script src="/rooms.js"></script>
+<script src="/map.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
