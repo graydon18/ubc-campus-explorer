@@ -1,0 +1,6 @@
+{
+	"title": "emptyInput",
+	"input": {},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

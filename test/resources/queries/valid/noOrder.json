@@ -1,0 +1,2250 @@
+{
+	"title": "noOrder",
+	"input": {
+		"WHERE": {
+			"GT": {
+				"sections_pass": 600
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_dept",
+				"sections_id",
+				"sections_pass"
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": [
+		{
+			"sections_dept": "apsc",
+			"sections_id": "100",
+			"sections_pass": 810
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "101",
+			"sections_pass": 719
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "160",
+			"sections_pass": 808
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "160",
+			"sections_pass": 645
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "160",
+			"sections_pass": 698
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "160",
+			"sections_pass": 715
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "160",
+			"sections_pass": 662
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "160",
+			"sections_pass": 690
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "160",
+			"sections_pass": 735
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "160",
+			"sections_pass": 691
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "201",
+			"sections_pass": 717
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "201",
+			"sections_pass": 757
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "201",
+			"sections_pass": 685
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "201",
+			"sections_pass": 664
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "201",
+			"sections_pass": 624
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "201",
+			"sections_pass": 618
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "201",
+			"sections_pass": 679
+		},
+		{
+			"sections_dept": "apsc",
+			"sections_id": "450",
+			"sections_pass": 718
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "112",
+			"sections_pass": 1307
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "112",
+			"sections_pass": 1546
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "112",
+			"sections_pass": 1578
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "112",
+			"sections_pass": 1153
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "112",
+			"sections_pass": 1215
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "112",
+			"sections_pass": 1630
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "112",
+			"sections_pass": 1442
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "112",
+			"sections_pass": 1710
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "112",
+			"sections_pass": 1586
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "112",
+			"sections_pass": 1419
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "121",
+			"sections_pass": 1648
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "121",
+			"sections_pass": 1768
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "121",
+			"sections_pass": 1780
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "121",
+			"sections_pass": 1670
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "121",
+			"sections_pass": 1761
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "121",
+			"sections_pass": 1758
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "121",
+			"sections_pass": 1760
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "121",
+			"sections_pass": 1795
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "121",
+			"sections_pass": 1817
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 1483
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 1525
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 915
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 1501
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 1476
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 797
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 1318
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 1518
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 833
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 1377
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 910
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 1501
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "140",
+			"sections_pass": 1571
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 915
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 958
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1087
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1147
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1084
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1133
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 999
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1062
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1126
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1126
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1158
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1257
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1174
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1174
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1126
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1146
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1026
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "200",
+			"sections_pass": 1091
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "201",
+			"sections_pass": 750
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "201",
+			"sections_pass": 822
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "201",
+			"sections_pass": 679
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "201",
+			"sections_pass": 854
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "201",
+			"sections_pass": 733
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "201",
+			"sections_pass": 884
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "201",
+			"sections_pass": 709
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "201",
+			"sections_pass": 729
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "201",
+			"sections_pass": 804
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "234",
+			"sections_pass": 670
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "234",
+			"sections_pass": 684
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "234",
+			"sections_pass": 603
+		},
+		{
+			"sections_dept": "biol",
+			"sections_id": "234",
+			"sections_pass": 646
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "121",
+			"sections_pass": 1526
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "121",
+			"sections_pass": 1762
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "121",
+			"sections_pass": 1586
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "121",
+			"sections_pass": 1551
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "121",
+			"sections_pass": 1667
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "121",
+			"sections_pass": 1674
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "121",
+			"sections_pass": 1634
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "121",
+			"sections_pass": 1699
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "123",
+			"sections_pass": 1409
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "123",
+			"sections_pass": 1359
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "123",
+			"sections_pass": 1394
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "123",
+			"sections_pass": 1530
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "123",
+			"sections_pass": 1441
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "123",
+			"sections_pass": 1386
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "123",
+			"sections_pass": 1545
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "154",
+			"sections_pass": 635
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "154",
+			"sections_pass": 625
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "154",
+			"sections_pass": 650
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "154",
+			"sections_pass": 642
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "154",
+			"sections_pass": 668
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "205",
+			"sections_pass": 919
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "205",
+			"sections_pass": 1159
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "205",
+			"sections_pass": 963
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "205",
+			"sections_pass": 989
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "205",
+			"sections_pass": 845
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "205",
+			"sections_pass": 869
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "205",
+			"sections_pass": 846
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "233",
+			"sections_pass": 954
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "233",
+			"sections_pass": 1006
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "233",
+			"sections_pass": 1073
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "233",
+			"sections_pass": 880
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "233",
+			"sections_pass": 955
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "233",
+			"sections_pass": 936
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "233",
+			"sections_pass": 921
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "235",
+			"sections_pass": 1049
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "235",
+			"sections_pass": 1084
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "235",
+			"sections_pass": 1086
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "235",
+			"sections_pass": 990
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "235",
+			"sections_pass": 1042
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "235",
+			"sections_pass": 1156
+		},
+		{
+			"sections_dept": "chem",
+			"sections_id": "235",
+			"sections_pass": 1057
+		},
+		{
+			"sections_dept": "clst",
+			"sections_id": "301",
+			"sections_pass": 730
+		},
+		{
+			"sections_dept": "clst",
+			"sections_id": "301",
+			"sections_pass": 661
+		},
+		{
+			"sections_dept": "clst",
+			"sections_id": "301",
+			"sections_pass": 603
+		},
+		{
+			"sections_dept": "clst",
+			"sections_id": "301",
+			"sections_pass": 665
+		},
+		{
+			"sections_dept": "clst",
+			"sections_id": "301",
+			"sections_pass": 632
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "101",
+			"sections_pass": 626
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "101",
+			"sections_pass": 705
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "101",
+			"sections_pass": 662
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "202",
+			"sections_pass": 948
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "202",
+			"sections_pass": 827
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "202",
+			"sections_pass": 893
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "202",
+			"sections_pass": 802
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "203",
+			"sections_pass": 778
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "204",
+			"sections_pass": 1367
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "205",
+			"sections_pass": 874
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "290",
+			"sections_pass": 661
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "290",
+			"sections_pass": 829
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "290",
+			"sections_pass": 680
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "290",
+			"sections_pass": 655
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "290",
+			"sections_pass": 814
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "290",
+			"sections_pass": 610
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "290",
+			"sections_pass": 1288
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "290",
+			"sections_pass": 667
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "291",
+			"sections_pass": 624
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "291",
+			"sections_pass": 798
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "291",
+			"sections_pass": 628
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "291",
+			"sections_pass": 623
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "291",
+			"sections_pass": 1309
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "291",
+			"sections_pass": 714
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "292",
+			"sections_pass": 706
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "292",
+			"sections_pass": 784
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "292",
+			"sections_pass": 793
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "292",
+			"sections_pass": 716
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "292",
+			"sections_pass": 869
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "292",
+			"sections_pass": 790
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "292",
+			"sections_pass": 683
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "293",
+			"sections_pass": 625
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "293",
+			"sections_pass": 648
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "293",
+			"sections_pass": 698
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "293",
+			"sections_pass": 634
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "293",
+			"sections_pass": 604
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "294",
+			"sections_pass": 638
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "294",
+			"sections_pass": 774
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "294",
+			"sections_pass": 656
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "294",
+			"sections_pass": 643
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "294",
+			"sections_pass": 717
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "294",
+			"sections_pass": 724
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "295",
+			"sections_pass": 673
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "295",
+			"sections_pass": 764
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "295",
+			"sections_pass": 641
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "295",
+			"sections_pass": 662
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "295",
+			"sections_pass": 703
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "295",
+			"sections_pass": 697
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "296",
+			"sections_pass": 693
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "296",
+			"sections_pass": 832
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "296",
+			"sections_pass": 737
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "296",
+			"sections_pass": 718
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "296",
+			"sections_pass": 788
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "296",
+			"sections_pass": 811
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "296",
+			"sections_pass": 781
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "296",
+			"sections_pass": 630
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "298",
+			"sections_pass": 648
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "298",
+			"sections_pass": 911
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "298",
+			"sections_pass": 751
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "298",
+			"sections_pass": 679
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "298",
+			"sections_pass": 644
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "298",
+			"sections_pass": 813
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "298",
+			"sections_pass": 797
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "390",
+			"sections_pass": 661
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "390",
+			"sections_pass": 814
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "390",
+			"sections_pass": 712
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "390",
+			"sections_pass": 816
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "390",
+			"sections_pass": 732
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "393",
+			"sections_pass": 694
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "393",
+			"sections_pass": 674
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "393",
+			"sections_pass": 723
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "393",
+			"sections_pass": 713
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "393",
+			"sections_pass": 690
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "393",
+			"sections_pass": 612
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "394",
+			"sections_pass": 713
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "394",
+			"sections_pass": 771
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "394",
+			"sections_pass": 689
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "394",
+			"sections_pass": 617
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "394",
+			"sections_pass": 757
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "394",
+			"sections_pass": 712
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "394",
+			"sections_pass": 637
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "395",
+			"sections_pass": 823
+		},
+		{
+			"sections_dept": "comm",
+			"sections_id": "395",
+			"sections_pass": 701
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "110",
+			"sections_pass": 886
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "110",
+			"sections_pass": 819
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "110",
+			"sections_pass": 601
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "110",
+			"sections_pass": 966
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "110",
+			"sections_pass": 736
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "121",
+			"sections_pass": 701
+		},
+		{
+			"sections_dept": "cpsc",
+			"sections_id": "210",
+			"sections_pass": 696
+		},
+		{
+			"sections_dept": "crwr",
+			"sections_id": "200",
+			"sections_pass": 871
+		},
+		{
+			"sections_dept": "crwr",
+			"sections_id": "200",
+			"sections_pass": 915
+		},
+		{
+			"sections_dept": "crwr",
+			"sections_id": "200",
+			"sections_pass": 663
+		},
+		{
+			"sections_dept": "crwr",
+			"sections_id": "200",
+			"sections_pass": 836
+		},
+		{
+			"sections_dept": "crwr",
+			"sections_id": "200",
+			"sections_pass": 1111
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "101",
+			"sections_pass": 1948
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "101",
+			"sections_pass": 2278
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "101",
+			"sections_pass": 2124
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "101",
+			"sections_pass": 2099
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "101",
+			"sections_pass": 2023
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "101",
+			"sections_pass": 1962
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "101",
+			"sections_pass": 2063
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "101",
+			"sections_pass": 2438
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "101",
+			"sections_pass": 2286
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "101",
+			"sections_pass": 2378
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "102",
+			"sections_pass": 2134
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "102",
+			"sections_pass": 1787
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "102",
+			"sections_pass": 1827
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "102",
+			"sections_pass": 1705
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "102",
+			"sections_pass": 1705
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "102",
+			"sections_pass": 1866
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "102",
+			"sections_pass": 2083
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "102",
+			"sections_pass": 2019
+		},
+		{
+			"sections_dept": "econ",
+			"sections_id": "102",
+			"sections_pass": 2169
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "110",
+			"sections_pass": 1579
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "110",
+			"sections_pass": 1948
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "110",
+			"sections_pass": 1990
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "110",
+			"sections_pass": 1435
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "110",
+			"sections_pass": 1474
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "110",
+			"sections_pass": 689
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "110",
+			"sections_pass": 1626
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "110",
+			"sections_pass": 1398
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "110",
+			"sections_pass": 1590
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "112",
+			"sections_pass": 2498
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "112",
+			"sections_pass": 2994
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "112",
+			"sections_pass": 2698
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "112",
+			"sections_pass": 2491
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "112",
+			"sections_pass": 2466
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "112",
+			"sections_pass": 1294
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "112",
+			"sections_pass": 2655
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "112",
+			"sections_pass": 2557
+		},
+		{
+			"sections_dept": "engl",
+			"sections_id": "112",
+			"sections_pass": 2502
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_id": "114",
+			"sections_pass": 1950
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_id": "114",
+			"sections_pass": 1830
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_id": "114",
+			"sections_pass": 1470
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_id": "114",
+			"sections_pass": 1738
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_id": "114",
+			"sections_pass": 2016
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_id": "114",
+			"sections_pass": 2015
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_id": "114",
+			"sections_pass": 1064
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_id": "114",
+			"sections_pass": 1227
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_id": "114",
+			"sections_pass": 1475
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_id": "118",
+			"sections_pass": 1059
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_id": "118",
+			"sections_pass": 882
+		},
+		{
+			"sections_dept": "eosc",
+			"sections_id": "118",
+			"sections_pass": 805
+		},
+		{
+			"sections_dept": "ling",
+			"sections_id": "100",
+			"sections_pass": 641
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "100",
+			"sections_pass": 927
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "100",
+			"sections_pass": 1064
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "100",
+			"sections_pass": 948
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "100",
+			"sections_pass": 969
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "100",
+			"sections_pass": 963
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "100",
+			"sections_pass": 1044
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "100",
+			"sections_pass": 1020
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "100",
+			"sections_pass": 1171
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "100",
+			"sections_pass": 923
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "100",
+			"sections_pass": 1058
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "101",
+			"sections_pass": 982
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "101",
+			"sections_pass": 1122
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "101",
+			"sections_pass": 1012
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "101",
+			"sections_pass": 1114
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "101",
+			"sections_pass": 1050
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "101",
+			"sections_pass": 1137
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "101",
+			"sections_pass": 1390
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "101",
+			"sections_pass": 1018
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "101",
+			"sections_pass": 1166
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "102",
+			"sections_pass": 621
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "102",
+			"sections_pass": 605
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "102",
+			"sections_pass": 756
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "103",
+			"sections_pass": 632
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "103",
+			"sections_pass": 739
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "104",
+			"sections_pass": 787
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "104",
+			"sections_pass": 817
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "104",
+			"sections_pass": 778
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "104",
+			"sections_pass": 842
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "104",
+			"sections_pass": 783
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "104",
+			"sections_pass": 609
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "104",
+			"sections_pass": 874
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "104",
+			"sections_pass": 816
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "104",
+			"sections_pass": 703
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "104",
+			"sections_pass": 813
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "105",
+			"sections_pass": 911
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "105",
+			"sections_pass": 973
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "105",
+			"sections_pass": 748
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "105",
+			"sections_pass": 967
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "105",
+			"sections_pass": 780
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "105",
+			"sections_pass": 956
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "105",
+			"sections_pass": 949
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "105",
+			"sections_pass": 906
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "105",
+			"sections_pass": 1065
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "152",
+			"sections_pass": 644
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "152",
+			"sections_pass": 626
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "152",
+			"sections_pass": 649
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "152",
+			"sections_pass": 689
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "152",
+			"sections_pass": 717
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "184",
+			"sections_pass": 608
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "200",
+			"sections_pass": 715
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "200",
+			"sections_pass": 762
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "200",
+			"sections_pass": 705
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "200",
+			"sections_pass": 733
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "200",
+			"sections_pass": 668
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "200",
+			"sections_pass": 799
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "200",
+			"sections_pass": 818
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "200",
+			"sections_pass": 859
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "200",
+			"sections_pass": 754
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "200",
+			"sections_pass": 944
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "221",
+			"sections_pass": 662
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "221",
+			"sections_pass": 662
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "221",
+			"sections_pass": 761
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "221",
+			"sections_pass": 621
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "221",
+			"sections_pass": 835
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "253",
+			"sections_pass": 656
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "253",
+			"sections_pass": 638
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "253",
+			"sections_pass": 663
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "253",
+			"sections_pass": 620
+		},
+		{
+			"sections_dept": "math",
+			"sections_id": "253",
+			"sections_pass": 736
+		},
+		{
+			"sections_dept": "micb",
+			"sections_id": "202",
+			"sections_pass": 658
+		},
+		{
+			"sections_dept": "micb",
+			"sections_id": "202",
+			"sections_pass": 704
+		},
+		{
+			"sections_dept": "micb",
+			"sections_id": "202",
+			"sections_pass": 674
+		},
+		{
+			"sections_dept": "micb",
+			"sections_id": "202",
+			"sections_pass": 740
+		},
+		{
+			"sections_dept": "micb",
+			"sections_id": "202",
+			"sections_pass": 689
+		},
+		{
+			"sections_dept": "micb",
+			"sections_id": "202",
+			"sections_pass": 696
+		},
+		{
+			"sections_dept": "micb",
+			"sections_id": "202",
+			"sections_pass": 668
+		},
+		{
+			"sections_dept": "phil",
+			"sections_id": "120",
+			"sections_pass": 658
+		},
+		{
+			"sections_dept": "phil",
+			"sections_id": "120",
+			"sections_pass": 693
+		},
+		{
+			"sections_dept": "phil",
+			"sections_id": "120",
+			"sections_pass": 1245
+		},
+		{
+			"sections_dept": "phil",
+			"sections_id": "120",
+			"sections_pass": 851
+		},
+		{
+			"sections_dept": "phil",
+			"sections_id": "120",
+			"sections_pass": 634
+		},
+		{
+			"sections_dept": "phil",
+			"sections_id": "120",
+			"sections_pass": 682
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "100",
+			"sections_pass": 754
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "100",
+			"sections_pass": 719
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "100",
+			"sections_pass": 669
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "100",
+			"sections_pass": 631
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "100",
+			"sections_pass": 734
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "100",
+			"sections_pass": 699
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "100",
+			"sections_pass": 757
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "100",
+			"sections_pass": 740
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "101",
+			"sections_pass": 1247
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "101",
+			"sections_pass": 1497
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "101",
+			"sections_pass": 1423
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "101",
+			"sections_pass": 1342
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "101",
+			"sections_pass": 1558
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "101",
+			"sections_pass": 1460
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "101",
+			"sections_pass": 1395
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "101",
+			"sections_pass": 1521
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "102",
+			"sections_pass": 649
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "157",
+			"sections_pass": 765
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "157",
+			"sections_pass": 691
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "157",
+			"sections_pass": 780
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "158",
+			"sections_pass": 668
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "158",
+			"sections_pass": 624
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "159",
+			"sections_pass": 761
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "159",
+			"sections_pass": 777
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "170",
+			"sections_pass": 872
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "170",
+			"sections_pass": 791
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "170",
+			"sections_pass": 798
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "170",
+			"sections_pass": 663
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "170",
+			"sections_pass": 815
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "170",
+			"sections_pass": 772
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "170",
+			"sections_pass": 757
+		},
+		{
+			"sections_dept": "phys",
+			"sections_id": "170",
+			"sections_pass": 862
+		},
+		{
+			"sections_dept": "poli",
+			"sections_id": "100",
+			"sections_pass": 917
+		},
+		{
+			"sections_dept": "poli",
+			"sections_id": "100",
+			"sections_pass": 695
+		},
+		{
+			"sections_dept": "poli",
+			"sections_id": "100",
+			"sections_pass": 872
+		},
+		{
+			"sections_dept": "poli",
+			"sections_id": "100",
+			"sections_pass": 630
+		},
+		{
+			"sections_dept": "poli",
+			"sections_id": "101",
+			"sections_pass": 664
+		},
+		{
+			"sections_dept": "poli",
+			"sections_id": "101",
+			"sections_pass": 662
+		},
+		{
+			"sections_dept": "poli",
+			"sections_id": "101",
+			"sections_pass": 619
+		},
+		{
+			"sections_dept": "poli",
+			"sections_id": "101",
+			"sections_pass": 622
+		},
+		{
+			"sections_dept": "poli",
+			"sections_id": "260",
+			"sections_pass": 623
+		},
+		{
+			"sections_dept": "poli",
+			"sections_id": "260",
+			"sections_pass": 721
+		},
+		{
+			"sections_dept": "poli",
+			"sections_id": "260",
+			"sections_pass": 656
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "101",
+			"sections_pass": 725
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "101",
+			"sections_pass": 1383
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "101",
+			"sections_pass": 1058
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "101",
+			"sections_pass": 1438
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "101",
+			"sections_pass": 2201
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "101",
+			"sections_pass": 723
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "101",
+			"sections_pass": 1966
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "101",
+			"sections_pass": 1953
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "101",
+			"sections_pass": 1053
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "102",
+			"sections_pass": 760
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "102",
+			"sections_pass": 1391
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "102",
+			"sections_pass": 1188
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "102",
+			"sections_pass": 1442
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "102",
+			"sections_pass": 2289
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "102",
+			"sections_pass": 863
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "102",
+			"sections_pass": 2095
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "102",
+			"sections_pass": 1785
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "102",
+			"sections_pass": 1067
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "217",
+			"sections_pass": 811
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "217",
+			"sections_pass": 725
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "302",
+			"sections_pass": 641
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "307",
+			"sections_pass": 657
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "307",
+			"sections_pass": 632
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "307",
+			"sections_pass": 689
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "307",
+			"sections_pass": 793
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "307",
+			"sections_pass": 804
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "307",
+			"sections_pass": 643
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "314",
+			"sections_pass": 744
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "314",
+			"sections_pass": 782
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "314",
+			"sections_pass": 691
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "314",
+			"sections_pass": 699
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "314",
+			"sections_pass": 806
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "314",
+			"sections_pass": 865
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "314",
+			"sections_pass": 892
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "314",
+			"sections_pass": 825
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "314",
+			"sections_pass": 699
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "315",
+			"sections_pass": 695
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "315",
+			"sections_pass": 658
+		},
+		{
+			"sections_dept": "psyc",
+			"sections_id": "315",
+			"sections_pass": 733
+		},
+		{
+			"sections_dept": "stat",
+			"sections_id": "200",
+			"sections_pass": 770
+		},
+		{
+			"sections_dept": "stat",
+			"sections_id": "200",
+			"sections_pass": 765
+		},
+		{
+			"sections_dept": "stat",
+			"sections_id": "200",
+			"sections_pass": 653
+		},
+		{
+			"sections_dept": "stat",
+			"sections_id": "200",
+			"sections_pass": 625
+		},
+		{
+			"sections_dept": "stat",
+			"sections_id": "200",
+			"sections_pass": 721
+		},
+		{
+			"sections_dept": "stat",
+			"sections_id": "200",
+			"sections_pass": 797
+		},
+		{
+			"sections_dept": "stat",
+			"sections_id": "200",
+			"sections_pass": 725
+		},
+		{
+			"sections_dept": "stat",
+			"sections_id": "200",
+			"sections_pass": 827
+		},
+		{
+			"sections_dept": "wrds",
+			"sections_id": "150",
+			"sections_pass": 1721
+		},
+		{
+			"sections_dept": "wrds",
+			"sections_id": "150",
+			"sections_pass": 1856
+		}
+	]
+}

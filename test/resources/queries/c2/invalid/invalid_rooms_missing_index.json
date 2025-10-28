@@ -1,0 +1,6 @@
+{
+	"title": "invalid_rooms_missing_index",
+	"input": "This test would be for addDataset, not performQuery",
+	"errorExpected": true,
+	"expected": "InsightError"
+}

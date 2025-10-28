@@ -1,0 +1,15 @@
+{
+	"title": "invalid_empty_group",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": []
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": [],
+			"APPLY": []
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

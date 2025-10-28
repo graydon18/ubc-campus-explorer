@@ -1,0 +1,6 @@
+{
+	"title": "inputIsNotObject",
+	"input": "",
+	"errorExpected": true,
+	"expected": "InsightError"
+}

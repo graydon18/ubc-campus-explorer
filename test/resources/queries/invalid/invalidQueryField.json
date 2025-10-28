@@ -1,0 +1,20 @@
+{
+	"title": "invalidQueryField",
+	"input": {
+		"WHERE": {
+			"IS": {
+				"sections_department": "cpsc"
+			}
+		},
+		"OPTIONS": {
+			"COLUMNS": [
+				"sections_department",
+				"sections_id",
+				"sections_avg"
+			],
+			"ORDER": "sections_avg"
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}

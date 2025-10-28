@@ -1,0 +1,25 @@
+{
+	"title": "valid_multi_key_sorting",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": ["sections_dept", "sections_year", "maxAvg"],
+			"ORDER": {
+				"dir": "DOWN",
+				"keys": ["maxAvg", "sections_dept"]
+			}
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": ["sections_dept", "sections_year"],
+			"APPLY": [
+				{
+					"maxAvg": {
+						"MAX": "sections_avg"
+					}
+				}
+			]
+		}
+	},
+	"errorExpected": false,
+	"expected": []
+}

@@ -1,0 +1,33 @@
+{
+    "title": "doubleWildcard",
+    "input": {
+        "WHERE": {
+            "AND": [
+                {
+                    "GT": {
+                        "sections_avg": 93
+                    }
+                },
+                {
+                    "IS": {
+                        "sections_id": "*1*"
+                    }
+                },
+                {
+                    "IS": {
+                        "sections_dept": "cpsc"
+                    }
+                }
+            ]
+        },
+        "OPTIONS": {
+            "COLUMNS": ["sections_dept", "sections_id", "sections_avg"],
+            "ORDER": "sections_avg"
+        }
+    },
+    "errorExpected": false,
+    "expected": [
+        { "sections_dept": "cpsc", "sections_id": "501", "sections_avg": 94 },
+        { "sections_dept": "cpsc", "sections_id": "501", "sections_avg": 94 }
+    ]
+}

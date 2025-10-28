@@ -1,0 +1,15 @@
+{
+	"title": "invalid_group_key",
+	"input": {
+		"WHERE": {},
+		"OPTIONS": {
+			"COLUMNS": ["sections_invalid"]
+		},
+		"TRANSFORMATIONS": {
+			"GROUP": ["sections_invalid"],
+			"APPLY": []
+		}
+	},
+	"errorExpected": true,
+	"expected": "InsightError"
+}
